@@ -1,0 +1,1 @@
+{"description":"Low-volatility favourite-basket prediction-market bot for predicted-predictions-week-01 (Node 22+, standard library only)","engines":{"node":">=22"},"name":"calibrated-event-value","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","check":"node --check bot.mjs && node --check bind.mjs"},"type":"module","version":"1.0.0"}
