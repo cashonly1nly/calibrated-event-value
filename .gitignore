@@ -1,0 +1,14 @@
+# Secrets and local runtime state — never commit these
+.env
+.env.*
+*.key
+node/calibrated-event-value-state.json
+calibrated-event-value-state.json
+*-state.json
+*-state.json.tmp
+
+# Dependencies / build output (this project has none, but keep the tree clean)
+node_modules/
+dist/
+*.log
+.DS_Store
